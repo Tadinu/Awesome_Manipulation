@@ -35,6 +35,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) · [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) · [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
 - [Robotics Notebooks, Chong Liu](https://github.com/ImChong/Robotics_Notebooks)
 - [Robotics Center](https://www.roboticscenter.ai)
+- [Zero2Robot](https://zero2robot.com) · [Github](https://github.com/kaushikb11/zero2robot) · https://github.com/google-deepmind/mujoco/discussions/3398
 
 ## Surveys
 
