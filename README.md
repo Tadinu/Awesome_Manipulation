@@ -881,7 +881,8 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/cuRobo--MPC-lightblue?style=flat-square)](https://nvlabs.github.io/curobo) [![](https://img.shields.io/badge/NVlabs-curobo-black?style=flat-square&logo=github)](https://github.com/NVlabs/curobo) <img src="https://img.shields.io/github/stars/NVlabs/curobo?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/machines--in--motion-force_feedback_mpc-black?style=flat-square&logo=github)](https://github.com/machines-in-motion/force_feedback_mpc) <img src="https://img.shields.io/github/stars/machines-in-motion/force_feedback_mpc?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/machines--in--motion-croco_mpc_utils-black?style=flat-square&logo=github)](https://github.com/machines-in-motion/croco_mpc_utils) <img src="https://img.shields.io/github/stars/machines-in-motion/croco_mpc_utils?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/SemRoCo-giskardpy-black?style=flat-square&logo=github)](https://github.com/SemRoCo/giskardpy) <img src="https://img.shields.io/github/stars/SemRoCo/giskardpy?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/se--hwan-cusadi-black?style=flat-square&logo=github)](https://github.com/se-hwan/cusadi) <img src="https://img.shields.io/github/stars/se-hwan/cusadi?style=flat-square&color=yellow"> Torch + Casadi
+- [![](https://img.shields.io/badge/SemRoCo-giskardpy-black?style=flat-square&logo=github)](https://github.com/SemRoCo/giskardpy) <img src="https://img.shields.io/github/stars/SemRoCo/giskardpy?style=flat-square&color=yellow"> Casadi
 </details>
 
 <details><summary><b>Sampling-based MPC</b></summary>
@@ -892,6 +893,7 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/edvinmandrejev-Pi--MPPI-black?style=flat-square&logo=github)](https://github.com/edvinmandrejev/Pi-MPPI) <img src="https://img.shields.io/github/stars/edvinmandrejev/Pi-MPPI?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/patsyuk03-thesis_2025-black?style=flat-square&logo=github)](https://github.com/patsyuk03/thesis_2025) <img src="https://img.shields.io/github/stars/patsyuk03/thesis_2025?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/google--deepmind-mujoco_mpc-black?style=flat-square&logo=github)](https://github.com/google-deepmind/mujoco_mpc) <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_mpc?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/johnviljoen-cusadi2-black?style=flat-square&logo=github)](https://github.com/johnviljoen/cusadi2) <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + Casadi
 - [![](https://img.shields.io/badge/tud--amr-gray?style=flat-square&logo=github)](https://github.com/tud-amr)
   - [![](https://img.shields.io/badge/biased--mppi-lightblue?style=flat-square)](https://autonomousrobots.nl/paper_websites/biased-mppi) [![](https://img.shields.io/badge/tud--amr-biased--mppi-black?style=flat-square&logo=github)](https://github.com/tud-amr/biased-mppi) <img src="https://img.shields.io/github/stars/tud-amr/biased-mppi?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/isaac--mppi-lightblue?style=flat-square)](https://autonomousrobots.nl/paper_websites/isaac-mppi) [![](https://img.shields.io/badge/tud--amr-mppi--isaac-black?style=flat-square&logo=github)](https://github.com/tud-amr/mppi-isaac) <img src="https://img.shields.io/github/stars/tud-amr/mppi-isaac?style=flat-square&color=yellow">
@@ -899,6 +901,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/vincekurtz-gpc-black?style=flat-square&logo=github)](https://github.com/vincekurtz/gpc) <img src="https://img.shields.io/github/stars/vincekurtz/gpc?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/vincekurtz-hydrax-black?style=flat-square&logo=github)](https://github.com/vincekurtz/hydrax) <img src="https://img.shields.io/github/stars/vincekurtz/hydrax?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/anindex-mtp-black?style=flat-square&logo=github)](https://github.com/anindex/mtp) <img src="https://img.shields.io/github/stars/anindex/mtp?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/yifanzhu95-contact_model_study-black?style=flat-square&logo=github)](https://github.com/yifanzhu95/contact_model_study) <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> MJW
 </details>
 
 <details><summary><b>Visuomotor Control</b></summary>
