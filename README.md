@@ -31,6 +31,7 @@ This curation covers a wide range of robotic manipulation tasks.
 
 ### Books/Tutorials - ML-based
 - [Learn-Robotics AI](https://learnrobotics.ai)
+- [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI, Harvard CS249r](https://mlsysbook.ai) · [Github](https://github.com/harvard-edge/cs249r_book)
 - [Open Source Robotics](https://robotics.growbotics.ai/use-cases/educational-robotics)
 - [RoboCloud Hub](https://robocloud-dashboard.vercel.app/robot-learning)
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) · [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) · [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
